@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zero Grid Club — Radios, local storage, and resilient everyday tech</title>
+  <meta name="description" content="Companion guides, specs, and honest kit builders for off-grid radios, local hard drives, and systems that still work when the network drops.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <circle cx="12" cy="18" r="2.2" fill="currentColor"/>
+            <path d="M7.8 14.2a6 6 0 0 1 8.4 0"/>
+            <path d="M4.5 10.8a10.5 10.5 0 0 1 15 0"/>
+          </svg>
+        </span>
+        <span>Zero Grid Club</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html" aria-current="page">Articles</a>
+        <a href="kit-builder.html">Kit Builder</a>
+        <a href="gear.html">What to Buy</a>
+        <a href="club.html">Club</a>
+        <a class="nav-yt" href="https://www.youtube.com/@ZeroGridClub" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-band">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Everything that didn't fit in the video.</h1>
+          <p class="hero-lead">Radios that text without cell towers, what actually belongs on a local hard drive, and strange infrastructure stories — with real numbers and honest limits.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="kit-builder.html">Build your starter kit</a>
+            <a class="btn btn-secondary" href="gear.html">Compare starter gear</a>
+          </div>
+        </div>
+        <aside class="signal-plate" aria-label="Featured radio benchmark">
+          <div class="signal-plate-head">
+            <span class="signal-plate-title">Pilot benchmark: LoRa 915 MHz</span>
+            <span class="signal-pill">No SIM required</span>
+          </div>
+          <svg class="signal-wave" viewBox="0 0 360 76" fill="none" aria-hidden="true">
+            <line x1="0" y1="38" x2="360" y2="38" stroke="#cfd7d0" stroke-width="1" stroke-dasharray="4 4"/>
+            <path d="M4 38 C 28 38, 36 12, 58 12 C 80 12, 88 64, 110 64 C 132 64, 140 16, 162 16 C 184 16, 194 58, 218 58 C 242 58, 250 22, 274 22 C 298 22, 308 52, 330 52 C 344 52, 350 38, 356 38" stroke="#d94814" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="58" cy="12" r="4" fill="#141c1b"/>
+            <circle cx="162" cy="16" r="4" fill="#141c1b"/>
+            <circle cx="274" cy="22" r="4" fill="#141c1b"/>
+          </svg>
+          <dl class="spec-rows">
+            <div class="spec-row"><dt>License-free US band</dt><dd>902–928 MHz ISM</dd></div>
+            <div class="spec-row"><dt>Entry board price</dt><dd>~$26–$40</dd></div>
+            <div class="spec-row"><dt>Suburban / ridge range</dt><dd>1–3 mi / 10+ mi</dd></div>
+            <div class="spec-row"><dt>Monthly carrier fee</dt><dd>$0</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="toolbar">
+        <div class="filter-group" role="group" aria-label="Filter articles by topic">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Everything</button>
+          <button type="button" class="filter-btn" data-filter="radio" aria-pressed="false">No-tower radios</button>
+          <button type="button" class="filter-btn" data-filter="storage" aria-pressed="false">Local storage</button>
+          <button type="button" class="filter-btn" data-filter="power" aria-pressed="false">Power &amp; solar</button>
+          <button type="button" class="filter-btn" data-filter="infra" aria-pressed="false">Odd infrastructure</button>
+        </div>
+        <input type="search" class="search-box" data-search placeholder="Find a video or topic..." aria-label="Search articles">
+      </div>
+
+      <a class="lead-story" href="articles/lora-25-dollar-radio.html" data-article-card data-tag="radio">
+        <div>
+          <div class="story-meta">
+            <span>No-tower radios</span>
+            <span>Pilot OG-01</span>
+          </div>
+          <h2>The $25 radio that texts across town with zero cell towers</h2>
+          <p>Why a matchbox-sized 915 MHz board can bounce encrypted messages miles without a SIM card — plus the exact walls, hills, and battery choices that make it fail.</p>
+          <span class="btn btn-secondary">Read the full field notes</span>
+        </div>
+        <div class="lead-callout">
+          <strong>Covered in this guide</strong>
+          <ul>
+            <li>Why 915 MHz travels farther than Wi-Fi on 1/10th the power</li>
+            <li>Heltec V3/V4 vs. SenseCAP T1000-E battery math</li>
+            <li>Honest urban range test vs. rooftop line-of-sight</li>
+            <li>What LoRa cannot do (voice, photos, emergency SOS)</li>
+          </ul>
+        </div>
+      </a>
+
+      <section class="article-grid" aria-label="Companion articles">
+        <a class="article-card" href="kit-builder.html" data-article-card data-tag="storage">
+          <div>
+            <span class="tag tag-pine">Local storage</span>
+            <h3>What actually belongs on an offline hard drive</h3>
+            <p>Offline Wikipedia, regional OpenStreetMap files, family records, and how to test your backup in Airplane Mode before an outage.</p>
+          </div>
+          <span class="story-meta">Open in Kit Builder</span>
+        </a>
+
+        <a class="article-card" href="gear.html#radios" data-article-card data-tag="radio">
+          <div>
+            <span class="tag tag-signal">No-tower radios</span>
+            <h3>Same battery: 21 hours vs. 12 days</h3>
+            <p>Why two mesh boards that look identical on paper have a 13x battery gap — ESP32 Wi-Fi chips vs. low-power nRF52 radios.</p>
+          </div>
+          <span class="story-meta">See hardware comparison</span>
+        </a>
+
+        <a class="article-card" href="gear.html#power" data-article-card data-tag="power">
+          <div>
+            <span class="tag">Power &amp; solar</span>
+            <h3>Why a 100 W solar panel rarely gives you 100 watts</h3>
+            <p>Cloud cover, panel angle, MPPT losses, and how to size a LiFePO4 battery bank so winter days don't leave you dark.</p>
+          </div>
+          <span class="story-meta">See power picks</span>
+        </a>
+
+        <a class="article-card" href="club.html" data-article-card data-tag="infra">
+          <div>
+            <span class="tag">Odd infrastructure</span>
+            <h3>Why your phone reaches a 20-mile tower on router-level power</h3>
+            <p>Your phone whispers back at roughly 200 mW. The secret sits inside the cell tower's directional antenna gain and timing slots.</p>
+          </div>
+          <span class="story-meta">Follow upcoming videos</span>
+        </a>
+      </section>
+
+      <p data-empty-state hidden>No articles matched that filter. Clear the search box or pick "Everything" above.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Zero Grid Club — Static field notes, zero tracking scripts, zero cookies.</span>
+      <div class="footer-links">
+        <a href="kit-builder.html">Kit Builder</a>
+        <a href="gear.html">What to Buy</a>
+        <a href="club.html">Club</a>
+        <a href="privacy/index.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

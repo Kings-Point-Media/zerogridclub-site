@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zero-Grid Kit Builder — Zero Grid Club</title>
+  <meta name="description" content="Answer four questions to get a practical off-grid radio, power, and local-storage kit with honest prices and an honest list of what it cannot do.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+            <circle cx="12" cy="18" r="2.2" fill="currentColor"/>
+            <path d="M7.8 14.2a6 6 0 0 1 8.4 0"/>
+            <path d="M4.5 10.8a10.5 10.5 0 0 1 15 0"/>
+          </svg>
+        </span>
+        <span>Zero Grid Club</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Articles</a>
+        <a href="kit-builder.html" aria-current="page">Kit Builder</a>
+        <a href="gear.html">What to Buy</a>
+        <a href="club.html">Club</a>
+        <a class="nav-yt" href="https://www.youtube.com/@ZeroGridClub" rel="noopener">YouTube</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Build your zero-grid starter kit</h1>
+        <p>Four quick questions. You get an itemized setup with realistic street prices and an honest list of what that kit cannot do.</p>
+      </div>
+    </section>
+
+    <div class="wrap builder-layout">
+      <form class="q-stack" data-kit-form>
+        <div class="q-block">
+          <fieldset>
+            <legend>1. Where will you use this most?</legend>
+            <div class="opt-grid">
+              <label class="opt-label"><input type="radio" name="env" value="city" checked><span>City or apartment</span></label>
+              <label class="opt-label"><input type="radio" name="env" value="van"><span>Road trip or van</span></label>
+              <label class="opt-label"><input type="radio" name="env" value="cabin"><span>Cabin or homestead</span></label>
+              <label class="opt-label"><input type="radio" name="env" value="backcountry"><span>Backcountry trails</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="q-block">
+          <fieldset>
+            <legend>2. What problem do you want to solve first?</legend>
+            <div class="opt-grid">
+              <label class="opt-label"><input type="radio" name="goal" value="comms" checked><span>Text without cell towers</span></label>
+              <label class="opt-label"><input type="radio" name="goal" value="storage"><span>Own offline files &amp; backups</span></label>
+              <label class="opt-label"><input type="radio" name="goal" value="power"><span>Survive a 3-day power outage</span></label>
+              <label class="opt-label"><input type="radio" name="goal" value="full"><span>Full radio + files + power kit</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="q-block">
+          <fieldset>
+            <legend>3. Target budget right now</legend>
+            <div class="opt-grid">
+              <label class="opt-label"><input type="radio" name="budget" value="starter" checked><span>Starter (under $100)</span></label>
+              <label class="opt-label"><input type="radio" name="budget" value="standard"><span>Balanced ($100–$250)</span></label>
+              <label class="opt-label"><input type="radio" name="budget" value="pro"><span>Multi-day resilient ($250+)</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="q-block">
+          <fieldset>
+            <legend>4. How hands-on do you want to get?</legend>
+            <div class="opt-grid">
+              <label class="opt-label"><input type="radio" name="comfort" value="ready" checked><span>Works out of the box</span></label>
+              <label class="opt-label"><input type="radio" name="comfort" value="tinker"><span>Happy flashing firmware</span></label>
+            </div>
+          </fieldset>
+        </div>
+      </form>
+
+      <aside class="kit-output" aria-live="polite">
+        <div class="kit-header">
+          <h2 style="margin:0;font-size:1.25rem;" data-kit-title>Apartment &amp; City Kit</h2>
+          <span class="kit-total" data-kit-total>~$40</span>
+        </div>
+        <ul class="kit-items" data-kit-items></ul>
+        <div class="limits-box">
+          <h3>Honest list of what this kit cannot do</h3>
+          <ul data-kit-limits></ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>Zero Grid Club — Interactive kit calculations run locally in your browser.</span>
+      <div class="footer-links">
+        <a href="index.html">Articles</a>
+        <a href="gear.html">What to Buy</a>
+        <a href="club.html">Club</a>
+        <a href="privacy/index.html">Privacy</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
